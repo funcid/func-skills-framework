@@ -1,6 +1,6 @@
 ---
 name: kotlin-spring-defaults
-description: Applies the owner's default Kotlin/Spring backend conventions (modules, Liquibase, Redis, OpenAPI, tests). Use when creating or changing Kotlin Spring services, Gradle modules, API clients, or backend tests unless the repo already defines stricter local rules.
+description: Applies the owner's default Kotlin/Spring backend conventions (modules, Liquibase, Redis, OpenAPI, tests). Use when creating or changing Kotlin Spring services, Gradle modules, API clients, or backend tests unless the repo already defines stricter local rules. Not for frontend, infra-only, or dependency-only bumps (use bump-dependencies for those).
 ---
 
 # Kotlin / Spring defaults
@@ -41,5 +41,6 @@ Personal defaults for backend work. Prefer repo-local conventions when they conf
 
 ## Don't
 
-- Rewrite architecture "for cleanliness" without a asked goal
+- Rewrite architecture "for cleanliness" without an asked goal
 - Expand this skill into frontend, infra-only, or non-JVM work
+- Own version catalog / BOM / dependency bumps — that is `bump-dependencies`

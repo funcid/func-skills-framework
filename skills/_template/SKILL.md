@@ -14,3 +14,5 @@ disable-model-invocation: true
 ## Examples
 
 Describe a concrete input and expected output.
+
+<!-- Optional: Don't, Output shape, Privacy (personal skills). Keep ambient skills short; omit disable-model-invocation only for ambient. -->

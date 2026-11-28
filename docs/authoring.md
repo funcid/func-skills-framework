@@ -13,11 +13,19 @@ Write in third person. Include what the skill does and when to use it (trigger t
 
 ## Naming
 
-Lowercase letters, numbers, hyphens. Max 64 characters. Prefer verbs/tasks: `review-pr`, not `helpers`.
+Lowercase letters, numbers, hyphens. Max 64 characters. Prefer verbs/tasks: `review-pr`, not `helpers`. Personal archive skills may use `my-*`.
 
 ## Invocation
 
 Default template sets `disable-model-invocation: true` so the skill loads when explicitly named. Omit that field only when the agent should auto-apply from ambient context.
+
+## Quality checklist
+
+- Triggers in `description` (what + when); add negative triggers when ambient would over-match
+- Keep ambient skills short — every line costs tokens on common backend work
+- Explicit skills: include at least one concrete Example
+- Personal skills: Privacy + Don't; ask before clone/path guess
+- Optional: Output shape, Don't (and ownership lines when skills overlap)
 
 ## After adding a skill
 

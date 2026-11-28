@@ -30,6 +30,7 @@ AGENTS.md         # instructions for agents
 |---|---|
 | `kotlin-spring-defaults` | ambient backend work |
 | `bump-dependencies` | explicit |
+| `verify-openapi-contract` | explicit |
 | `my-documents` | explicit |
 | `my-kpi` | explicit |
 
