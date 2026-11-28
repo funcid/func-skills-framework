@@ -24,6 +24,17 @@ install.py        # cross-platform installer
 AGENTS.md         # instructions for agents
 ```
 
+## Included skills
+
+| Skill | Invoke |
+|---|---|
+| `kotlin-spring-defaults` | ambient backend work |
+| `bump-dependencies` | explicit |
+| `my-documents` | explicit |
+| `my-kpi` | explicit |
+
+This repo is public. Skills stay generic: no employer/client names, no private URLs.
+
 ## Requirements
 
 - Python 3.9+
